@@ -1,0 +1,7 @@
+[
+  {"id": "basic", "namespace": "alpha", "name": "beta", "expected": "alpha/beta"},
+  {"id": "mixed_case", "namespace": "Team", "name": "Item", "expected": "Team/Item"},
+  {"id": "uppercase", "namespace": "API", "name": "URL", "expected": "API/URL"},
+  {"id": "unicode", "namespace": "作業", "name": "資料", "expected": "作業/資料"},
+  {"id": "preserve_content", "namespace": "x:y", "name": "z/w", "expected": "x:y/z/w"}
+]

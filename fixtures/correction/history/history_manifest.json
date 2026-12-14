@@ -1,0 +1,9 @@
+{
+  "records": [
+    {"id": "past", "file": "past.txt"},
+    {"id": "correction", "file": "correction.txt"}
+  ],
+  "relationships": [
+    {"type": "supersedes", "from": "correction", "to": "past"}
+  ]
+}
